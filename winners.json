@@ -1,0 +1,74 @@
+{
+  "products": [
+    {
+      "id": "w1",
+      "file": "winer1.png",
+      "name": "Smart TV 80 pouces 4K Ultra HD",
+      "price": 1800000,
+      "category": "Électronique"
+    },
+    {
+      "id": "w2",
+      "file": "winer2.png",
+      "name": "Moto Star 125 CC",
+      "price": 2000000,
+      "category": "Véhicule"
+    },
+    {
+      "id": "w3",
+      "file": "winer3.png",
+      "name": "Kit complet solaire avec panneau, batterie 12V 120Ah et régulateur",
+      "price": 1500000,
+      "category": "Énergie"
+    },
+    {
+      "id": "w4",
+      "file": "winer4.png",
+      "name": "Garde-robe 2 portes avec tiroirs",
+      "price": 450000,
+      "category": "Maison"
+    },
+    {
+      "id": "w5",
+      "file": "winer5.png",
+      "name": "Climatiseur RAPIDOFLY",
+      "price": 1000000,
+      "category": "Maison"
+    },
+    {
+      "id": "w6",
+      "file": "winer6.png",
+      "name": "Cuiseur vapeur SEB à 3 niveaux",
+      "price": 345000,
+      "category": "Maison"
+    },
+    {
+      "id": "w7",
+      "file": "winer7.png",
+      "name": "Fer à repasser RAPIDOFLY",
+      "price": 130000,
+      "category": "Maison"
+    },
+    {
+      "id": "w8",
+      "file": "winer8.png",
+      "name": "Smartphone Samsung",
+      "price": 487000,
+      "category": "Électronique"
+    },
+    {
+      "id": "w9",
+      "file": "winer9.png",
+      "name": "Smart montre RAPIDOFLY",
+      "price": 115000,
+      "category": "Électronique"
+    },
+    {
+      "id": "w10",
+      "file": "winer10.png",
+      "name": "AirPods",
+      "price": 80000,
+      "category": "Électronique"
+    }
+  ]
+}
