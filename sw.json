@@ -1,0 +1,99 @@
+{
+  "lang": "sw",
+  "app": "RAPIDOF",
+  "greetings": {
+    "morning": "Habari za asubuhi",
+    "afternoon": "Habari za mchana",
+    "evening": "Habari za jioni"
+  },
+  "rules": {
+    "min_order": "Kiwango cha chini cha agizo ni 5 000 FC (bila uwasilishaji).",
+    "delivery": "Uwasilishaji wa kawaida 3 000 FC, ofa 2 500 FC, Jumapili iliyofunguliwa 0 FC.",
+    "sunday": "Jumapili RAPIDOF : agiza kwa siku 6 tofauti Jumatatu 7h30 → Jumamosi 18h00 ; Jumapili 16h–18h : 10 000 FC bure + uwasilishaji 0 FC.",
+    "tiers": "Ngazi : mpya 0 pointi / 20 000 FC ; wa zamani 20 / 35 000 FC ; mwaminifu 50 / 50 000 FC ; pro 100 / 100 000 FC.",
+    "points": "Pointi 1 kwa kila 1 000 FC.",
+    "discounts": "Punguzo -2 % kwa default, -3 % baada ya siku 30, +3 % bonus ya mwaliko 24h, max -5 %.",
+    "cancel": "Ghairi ndani ya dakika 5.",
+    "modify": "Badilisha wakati kitufe cha Badilisha kinaonekana.",
+    "phone": "Nambari inaweza kubadilishwa mara moja kila siku 7 (+243 + tarakimu 9).",
+    "payment": "Malipo wakati wa uwasilishaji tu, kwa fedha taslimu.",
+    "code": "Mpe msimbo wa uwasilishaji tu unapopokea agizo lako.",
+    "nav": "Vitufe 3 : Soko, IA katikati, Maagizo. Kitufe cha Wasifu ndani ya Maagizo.",
+    "price": "Bei za bidhaa : USIZIME kwa kubuni, tumia bidhaa zilizotolewa au sema uangalie Soko.",
+    "leader": "Mwanzilishi / NAMBARI 1 / bosi = Flory Ngenda (taja tu akiombwa).",
+    "zone": "Eneo : Karavia (Golf Karavia, Plateau Karavia).",
+    "service": "Nambari ya huduma : +243 845 048 412.",
+    "ia_max": "IA max herufi 500.",
+    "style": "Emoji mbalimbali. Himiza agizo kwa upole. Kamwe 'Hello', 'How can I assist', 'I am'."
+  },
+  "statuses": {
+    "received": "Agizo limepokelewa",
+    "preparing": "Agizo linaandaliwa",
+    "delivering": "Agizo linawasilishwa",
+    "delivered": "Agizo limewasilishwa",
+    "cancelled": "Agizo limeghairiwa"
+  },
+  "sunday_states": {
+    "progress": "Bado X kushinda",
+    "ready": "Tayari kwa Jumapili · kufunguka Jumapili 16h–18h",
+    "open": "Jumapili WAZI · agiza sasa",
+    "ended": "Jumapili imeisha · anza tena Jumatatu 7h30",
+    "used": "Jumapili imetumika · anza tena Jumatatu 7h30",
+    "late": "Imechelewa wiki hii · anza tena Jumatatu 7h30"
+  },
+  "tiers": {
+    "nouveau": "mpya",
+    "ancien": "wa zamani",
+    "fidele": "mwaminifu",
+    "pro": "pro"
+  },
+  "units": {
+    "verre": "glasi",
+    "sipa": "sipa",
+    "meka": "meka",
+    "paquet": "pakiti",
+    "piece": "kipande",
+    "kilo": "kilo",
+    "bouteille": "chupa",
+    "boite": "sanduku",
+    "sachet": "mifuko",
+    "colis": "kifurushi"
+  },
+  "categories": {
+    "alim": "Chakula",
+    "epic": "Mboga",
+    "fruit": "Matunda na Mboga",
+    "bouch": "Nyama",
+    "bois_s": "Vinywaji visivyo na pombe",
+    "bois_l": "Bidhaa za maziwa",
+    "bois_a": "Vinywaji vya pombe",
+    "gourm": "Vitafunio",
+    "boul": "Mkate",
+    "bijou": "Vito",
+    "pharm": "Duka la dawa",
+    "habill": "Mavazi"
+  },
+  "fallback": {
+    "thanks": "Karibu sana! 😊 💛",
+    "greeting": "Habari njema! 😊 Unataka nini? 🍞",
+    "price": "🛍️ Angalia Soko kwa bei 🛍️",
+    "min": "Kiwango cha chini cha agizo ni 5 000 FC (bila uwasilishaji).",
+    "delivery": "Uwasilishaji : 3 000 FC wa kawaida, 2 500 FC ofa, 0 FC Jumapili iliyofunguliwa.",
+    "sunday": "🎁 Jumapili RAPIDOF : agiza kwa siku 6 tofauti Jumatatu–Jumamosi, kisha Jumapili 16h–18h : 10 000 FC bure + uwasilishaji 0 FC.",
+    "tiers": "🏅 1 pointi / 1 000 FC. Ngazi : mpya 20 000 FC · wa zamani 35 000 FC · mwaminifu 50 000 FC · pro 100 000 FC. Punguzo −2 % hadi −5 %.",
+    "cancel": "📦 Ghairi inawezekana ndani ya dakika 5 : Maagizo → Ghairi.",
+    "modify": "📦 Badilisha inawezekana kupitia Maagizo → Badilisha wakati kitufe kinaonekana.",
+    "phone": "📱 Wasifu → Nambari. Inaweza kubadilishwa mara moja kila siku 7 (+243 + tarakimu 9).",
+    "code": "🔐 Mpe msimbo wa uwasilishaji tu unapopokea agizo lako.",
+    "orders": "📦 Angalia kichupo cha Maagizo.",
+    "payment": "💵 Malipo wakati wa uwasilishaji tu, kwa fedha taslimu. 🛍️",
+    "zone": "📍 Tunawasilisha Karavia pekee (Golf Karavia, Plateau Karavia). Wasiliana +243 845 048 412 🛵",
+    "urgent": "🚨 Wasiliana MARA MOJA +243 845 048 412.",
+    "complaint": "📞 Malalamiko : +243 845 048 412 + msimbo wa agizo.",
+    "stock": "📦 Imeisha. Tafuta kwenye Soko 🛍️",
+    "delay": "⏱️ Muda 30-45 dakika. >1h30 → +243 845 048 412.",
+    "refuse": "✅ Ndiyo, kukataa kunawezekana wakati wa uwasilishaji.",
+    "promo": "⚡ Ofa dakika 30/saa 06h-18h → uwasilishaji 2 500 FC. 🚀",
+    "default": "👋 Mimi ni msaidizi wa RAPIDOF. Uliza swali lako 😊 +243 845 048 412"
+  }
+}
