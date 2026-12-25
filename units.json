@@ -1,0 +1,30 @@
+{
+  "units": [
+    "1 verre",
+    "1 sipa",
+    "1 meka",
+    "1 paquet",
+    "1 pièce",
+    "1 kilo",
+    "1 bouteille",
+    "1 boîte",
+    "1 sachet",
+    "3 pièces",
+    "1 demie-meka",
+    "1 colis"
+  ],
+  "categories": [
+    { "id": "alim",    "label": "Alimentation" },
+    { "id": "epic",    "label": "Épicerie" },
+    { "id": "fruit",   "label": "Fruits & Légumes" },
+    { "id": "bouch",   "label": "Boucherie" },
+    { "id": "bois_s",  "label": "Boissons sans alcool" },
+    { "id": "bois_l",  "label": "Produits laitiers" },
+    { "id": "bois_a",  "label": "Boissons alcoolisées" },
+    { "id": "gourm",   "label": "Gourmandises" },
+    { "id": "boul",    "label": "Boulangerie" },
+    { "id": "bijou",   "label": "Bijouterie" },
+    { "id": "pharm",   "label": "Pharmacie" },
+    { "id": "habill",  "label": "Habillement" }
+  ]
+}
