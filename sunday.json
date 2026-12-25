@@ -1,0 +1,24 @@
+{
+  "title": "Dimanche RAPIDOFLY",
+  "discount_label": "-100%",
+  "hero": "10 000 FC offerts + livraison 0 FC",
+  "window": { "day": 0, "start": 16, "end": 18 },
+  "goal": 6,
+  "reward": 10000,
+  "count_period": { "start_day": 1, "start_hour": 7.5, "end_day": 6, "end_hour": 18 },
+  "conditions": [
+    "Passez 6 commandes entre lundi 7h30 et samedi 18h00.",
+    "Le dimanche de 16h00 à 18h00, le compteur se débloque automatiquement.",
+    "Bénéficiez de 10 000 FC de réduction sur votre commande.",
+    "La livraison est offerte (0 FC) pendant cette fenêtre.",
+    "Offre valable une seule fois par dimanche et par compte."
+  ],
+  "states": {
+    "progress": "Encore X pour gagner",
+    "ready": "Prêt pour dimanche · ouverture dimanche 16h–18h",
+    "open": "Dimanche OUVERT · commandez maintenant",
+    "ended": "Dimanche terminé · reprise lundi 7h30",
+    "used": "Dimanche utilisé · reprenez lundi 7h30",
+    "late": "Trop tard cette semaine · reprenez lundi 7h30"
+  }
+}
