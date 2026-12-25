@@ -4,97 +4,97 @@
     {
       "id": "welcome",
       "title": "Bienvenue sur RAPIDOF",
-      "keywords": ["rapidof", "boutique", "courses", "lubumbashi", "paiement", "livraison", "detail", "unite", "presentation"],
+      "keywords": ["rapidof", "boutique", "courses", "lubumbashi", "paiement", "livraison", "detail", "unite", "presentation", "application", "app"],
       "content": "RAPIDOF est votre boutique de courses à Lubumbashi. Vous commandez vos produits du quotidien depuis votre téléphone, au détail, en choisissant l'unité et la quantité exactes, et vous payez uniquement à la livraison, en espèces."
     },
     {
       "id": "home",
       "title": "Écran d'accueil",
-      "keywords": ["accueil", "ecran", "market", "onglet", "navigation", "panier", "recherche", "logo", "profil", "arrivee"],
-      "content": "À l'ouverture, vous arrivez sur Market. En haut : logo RAPIDOF + Lubumbashi, barre de recherche, bouton étoile IA, pastille panier avec le nombre d'articles et le total en FC. En bas : 3 boutons — Market, bouton central IA, Commandes. Dans Commandes, un bouton PROFIL en haut à droite ouvre votre compte."
+      "keywords": ["accueil", "ecran", "market", "onglet", "navigation", "panier", "recherche", "logo", "profil", "arrivee", "ouvrir", "demarrer", "interface"],
+      "content": "À l'ouverture, vous arrivez sur la page Market. En haut : logo RAPIDOF + Lubumbashi, barre de recherche, bouton étoile IA, pastille panier avec le nombre d'articles et le total en FC. En bas : 3 boutons — Market, bouton central IA, Commandes. Dans Commandes, un bouton PROFIL en haut à droite ouvre votre compte."
     },
     {
       "id": "market",
       "title": "Onglet Market",
-      "keywords": ["market", "recherche", "banniere", "categories", "carte", "produit", "dimanche", "confiance", "filtre", "defilement"],
+      "keywords": ["market", "recherche", "banniere", "categories", "carte", "produit", "dimanche", "confiance", "filtre", "defilement", "chercher", "trouver", "catalogue", "liste"],
       "content": "Market contient : barre de recherche filtrante + bouton IA ; bannière Dimanche RAPIDOF (progression 0/6 à 6/6, récompense 10 000 FC, messages 'encore X pour gagner', 'Prêt pour dimanche', 'Dimanche OUVERT', 'Dimanche terminé', 'Dimanche utilisé') ; barre de confiance (Paiement à la livraison, Livraison rapide, Assistance 24/7) ; catégories filtrantes (Tous, Alimentation, Épicerie, Fruits & Légumes, Boucherie, Boissons sans alcool, Produits laitiers, Boissons alcoolisées, Gourmandises, Boulangerie, Bijouterie, Pharmacie, Habillement) ; cartes produits avec photo, nom, prix remisé, ancien prix barré, unité, bouton panier orange, état rupture (croix) ou déjà au panier (coche). Chargement automatique au défilement."
     },
     {
       "id": "product",
       "title": "Fiche produit",
-      "keywords": ["fiche", "produit", "unite", "quantite", "ajouter", "panier", "stock", "rupture", "remise", "verre", "sipa", "meka", "paquet", "piece", "kilo", "bouteille", "boite", "sachet", "colis"],
+      "keywords": ["fiche", "produit", "unite", "quantite", "ajouter", "panier", "stock", "rupture", "remise", "verre", "sipa", "meka", "paquet", "piece", "kilo", "bouteille", "boite", "sachet", "colis", "choisir", "selectionner"],
       "content": "En touchant une carte produit : photo, nom, prix remisé, ancien prix barré + % de remise, description, badge En stock / Rupture. Section 'Choisissez votre quantité' avec unités de vente au détail : 1 verre, 1 sipa, 1 meka, 1 paquet, 1 pièce, 1 kilo, 1 bouteille, 1 boîte, 1 sachet, 3 pièces, 1 demie-meka, 1 colis. Unité sélectionnée en orange avec coche. Section Quantité avec −, champ clavier, +. Bouton 'Ajouter au panier · X FC'. Si déjà dans le panier avec cette unité : 'Déjà dans le panier · Voir le panier'. En rupture : bouton gris 'Rupture de stock'."
     },
     {
       "id": "cart",
       "title": "Panier (étape 1/2)",
-      "keywords": ["panier", "sous-total", "continuer", "quantite", "ligne", "supprimer", "retirer"],
+      "keywords": ["panier", "sous-total", "continuer", "quantite", "ligne", "supprimer", "retirer", "kikapu", "total", "article", "commande"],
       "content": "Chaque ligne du panier : image, nom, unité, prix unitaire × quantité, boutons − / champ / +, total de la ligne en doré. En bas : encadré Sous-total doré + bouton Continuer. Règles : un même produit dans deux unités différentes = deux lignes distinctes ; quantité 0 retire le produit ; panier conservé même si l'application est fermée."
     },
     {
       "id": "delivery",
       "title": "Livraison (étape 2/2)",
-      "keywords": ["livraison", "adresse", "frais", "standard", "promo", "dimanche", "minimum", "plafond", "commander", "total", "resume", "bouton"],
+      "keywords": ["livraison", "adresse", "frais", "standard", "promo", "dimanche", "minimum", "plafond", "commander", "total", "resume", "bouton", "uwasilishaji", "anwani", "payer"],
       "content": "Adresse obligatoire (avenue, quartier, référence), au moins 5 caractères. Frais : standard 3 000 FC (30–45 min), promo 2 500 FC, Dimanche débloqué 0 FC (dimanche 16h–18h après 6 jours validés). Si Dimanche ouvert mais non éligible : standard. Résumé : sous-total, remise Dimanche éventuelle (−10 000 FC), livraison (ou Offerte), Total à payer en pastille dorée/verte. Alertes : minimum requis sous 5 000 FC (orange), minimum atteint (vert, 'Vous pouvez continuer votre commande'), plafond dépassé (rouge), adresse manquante ('Adresse de livraison requise'). Bouton Commander : gris puis vert, 'Commander · X FC' ou 'Commander gratuitement · 0 FC'. Paiement uniquement à la livraison, en espèces."
     },
     {
       "id": "orders",
       "title": "Onglet Commandes",
-      "keywords": ["commandes", "statut", "code", "livraison", "annuler", "modifier", "livreur", "whatsapp", "suivi", "commande recue", "preparation", "livree", "annulee"],
+      "keywords": ["commandes", "statut", "code", "livraison", "annuler", "modifier", "livreur", "whatsapp", "suivi", "commande recue", "preparation", "livree", "annulee", "maagizo", "commande"],
       "content": "Chaque commande : badge de statut (COMMANDE REÇUE, En préparation, En livraison, Livrée, Annulée), code copiable (ex. RPD-261224-6Q1VPG), date, tableau Produit / Quantité · Unité, Total doré, carte Livraison estimée 30–45 min, bandeau éventuel Dimanche RAPIDOF appliqué, mention éventuelle Frais promo 2 500 FC, carte verte CODE DE LIVRAISON (4 chiffres + Copier + avertissement 'Ne communiquez ce code au livreur qu'à la réception'), carte 'Appel humain à venir · +243 845 048 412' (WhatsApp), pied de carte nom + nombre d'articles. Actions : Modifier tant que visible, Annuler dans les 5 minutes. Commande livrée : badge vert, date/heure, nom du livreur, total en vert."
     },
     {
       "id": "profile",
       "title": "Profil",
-      "keywords": ["profil", "compte", "palier", "points", "remise", "code promo", "parrainage", "telephone", "deconnexion", "bonus"],
+      "keywords": ["profil", "compte", "palier", "points", "remise", "code promo", "parrainage", "telephone", "deconnexion", "bonus", "wasifu", "compte", "numero"],
       "content": "Ouvert via PROFIL dans Commandes. Carte d'identité : initiale, nom, téléphone +243, palier (NOUVEAU, ANCIEN, FIDÈLE, PRO), badge de remise (−2 % à −5 %). Progression : barre vers palier suivant, points manquants, plafond actuel. Code promo personnel + Copier + statut bonus parrainage + Partager sur WhatsApp (+3 % pendant 24 h par filleul). Téléphone modifiable une fois tous les 7 jours (+243 + 9 chiffres). Bouton rouge Se déconnecter avec confirmation."
     },
     {
       "id": "sunday",
       "title": "Dimanche RAPIDOF",
-      "keywords": ["dimanche", "rapidof", "6 jours", "10 000", "recompense", "compteur", "16h", "18h", "offre", "gratuit"],
+      "keywords": ["dimanche", "rapidof", "6 jours", "10 000", "recompense", "compteur", "16h", "18h", "offre", "gratuit", "jumapili", "sunday", "ofaa", "dimanche rapidof"],
       "content": "Objectif : commander sur 6 jours différents entre lundi et samedi. Récompense le dimanche 16h–18h : 10 000 FC de produits offerts (dans la limite du sous-total) + livraison 0 FC. Compteur du lundi 7h30 au samedi 18h00, affiché X/6 dans la bannière Market. Après usage, reprise lundi 7h30. États : En cours, Prêt, Ouvert, Terminé, Utilisé, Trop tard. Application : carte Livraison 'Dimanche RAPIDOF 🎁' badge OFFERT, remise −10 000 FC, livraison 0 FC, total possible 0 FC, commande marquée 'Dimanche RAPIDOF appliqué'."
     },
     {
       "id": "ia",
       "title": "Assistant intelligent",
-      "keywords": ["assistant", "ia", "intelligent", "chat", "question", "historique", "500", "statut", "supprimer", "quitter"],
+      "keywords": ["assistant", "ia", "intelligent", "chat", "question", "historique", "500", "statut", "supprimer", "quitter", "msaidizi", "aide", "conseil"],
       "content": "Ouvert via le bouton central orange ou l'étoile IA dans la barre de recherche. Champ limité à 500 caractères avec compteur, bouton envoyer, réponse en quelques secondes, historique conservé, bouton Supprimer, bouton Quitter, statut (En ligne, Écrit..., Indisponible, Hors ligne). En cas de problème : vérifier la connexion puis appeler le +243 845 048 412."
     },
     {
       "id": "tiers",
       "title": "Paliers, points, remises",
-      "keywords": ["palier", "plafond", "point", "remise", "nouveau", "ancien", "fidele", "pro", "vip", "niveau"],
+      "keywords": ["palier", "plafond", "point", "remise", "nouveau", "ancien", "fidele", "pro", "vip", "niveau", "ngazi", "pointi", "punguzo", "mpya"],
       "content": "Paliers et plafonds : Nouveau 0 pt / 20 000 FC ; Ancien 20 pts / 35 000 FC ; Fidèle 50 pts / 50 000 FC ; Pro 100 pts / 100 000 FC. Points : 1 point par 1 000 FC de produits commandés. Remises : −2 % par défaut, −3 % après 30 jours depuis la première livraison, +3 % bonus parrainage 24 h, total plafonné à −5 %."
     },
     {
       "id": "rules",
       "title": "Règles essentielles",
-      "keywords": ["minimum", "livraison", "plafond", "points", "annulation", "modification", "telephone", "code", "paiement", "regle"],
+      "keywords": ["minimum", "livraison", "plafond", "points", "annulation", "modification", "telephone", "code", "paiement", "regle", "kiwango", "ghairi", "malipo"],
       "content": "Minimum : 5 000 FC de produits (hors livraison). Livraison : 3 000 FC standard, 2 500 FC promo, 0 FC Dimanche débloqué. Plafond selon palier. Points : 1 / 1 000 FC. Annulation dans les 5 minutes. Modification tant que le bouton Modifier est visible. Téléphone : 1 modification tous les 7 jours. Assistant IA : 500 caractères max. Code de livraison : uniquement à la réception. Paiement : uniquement à la livraison, en espèces."
     },
     {
       "id": "journey",
       "title": "Parcours complet",
-      "keywords": ["parcours", "etapes", "commander", "comment", "processus", "guide", "tutoriel"],
+      "keywords": ["parcours", "etapes", "commander", "comment", "processus", "guide", "tutoriel", "agiza", "commande"],
       "content": "Parcours en 10 étapes : 1) Se connecter. 2) Arriver sur Market. 3) Chercher un produit ou choisir une catégorie. 4) Ouvrir la fiche produit. 5) Choisir l'unité (verre, sipa, meka, paquet, pièce...). 6) Régler la quantité. 7) Ajouter au panier. 8) Vérifier le panier. 9) Continuer, saisir l'adresse complète, vérifier le résumé. 10) Commander (bouton vert), suivre la commande, copier le code de livraison, confirmer sur WhatsApp, payer à la réception."
     },
     {
       "id": "faq",
       "title": "FAQ",
-      "keywords": ["faq", "question", "frequente", "aide", "image", "probleme", "ne repond pas", "grisé", "rouge", "10 verres", "20 meka"],
+      "keywords": ["faq", "question", "frequente", "aide", "image", "probleme", "ne repond pas", "grisé", "rouge", "10 verres", "20 meka", "abari", "habar", "bonjor", "mersi", "kombien", "combien"],
       "content": "Comment commander : Market → produit → unité → quantité → panier → Continuer → adresse → Commander. Minimum : 5 000 FC de produits hors livraison. Livraison : 3 000 FC standard, 2 500 FC promo, 0 FC dimanche débloqué. Bouton Commander grisé/rouge : vérifier sous-total ≥ 5 000 FC, ≤ plafond du palier, adresse complète. 10 verres de riz : fiche Riz blanc → 1 verre → quantité 10 → Ajouter. 20 meka de farine : fiche Farine de maïs → 1 meka → quantité 20. Plusieurs unités = plusieurs lignes. Annuler : Commandes → Annuler dans 5 min. Modifier : Commandes → Modifier tant que visible. Récompenses : 6 jours différents lundi–samedi → 10 000 FC + livraison offerte dimanche 16h–18h. Changer numéro : Profil → Téléphone, 1 fois / 7 jours. Image absente : recharger, sinon +243 845 048 412. Assistant muet : vérifier connexion puis +243 845 048 412. Commande non reçue : bouton WhatsApp dans la commande ou +243 845 048 412."
     },
     {
       "id": "tips",
       "title": "Conseils",
-      "keywords": ["conseil", "astuce", "promo", "regrouper", "code", "livreur", "economiser"],
+      "keywords": ["conseil", "astuce", "promo", "regrouper", "code", "livreur", "economiser", "melesi", "asante", "merci"],
       "content": "Commandez aux heures promo pour réduire les frais. Regroupez les produits pour atteindre 5 000 FC. Vérifiez l'unité avant d'ajouter. Ne communiquez le code de livraison qu'à la réception. Partagez votre code promo pour le bonus parrainage. Gardez l'app ouverte pour suivre le livreur. En cas de doute, demandez à l'assistant."
     },
     {
       "id": "summary",
       "title": "En résumé",
-      "keywords": ["resume", "rapidof", "detail", "paiement", "suivi", "recompense", "assistant", "presentation"],
+      "keywords": ["resume", "rapidof", "detail", "paiement", "suivi", "recompense", "assistant", "presentation", "mokili", "bomengo"],
       "content": "RAPIDOF permet de commander au détail (verre, sipa, meka, paquet, pièce, kilo...) depuis votre téléphone, de payer à la livraison, de suivre la commande en temps réel, de gagner des points et récompenses, et d'être accompagné par un assistant intelligent."
     }
   ]
