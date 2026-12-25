@@ -1,0 +1,99 @@
+{
+  "lang": "en",
+  "app": "RAPIDOF",
+  "greetings": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening"
+  },
+  "rules": {
+    "min_order": "Minimum order is 5,000 FC (delivery excluded).",
+    "delivery": "Standard delivery 3,000 FC, promo 2,500 FC, unlocked Sunday 0 FC.",
+    "sunday": "Sunday RAPIDOF: order on 6 different days Monday 7:30 AM → Saturday 6:00 PM; Sunday 4 PM–6 PM: 10,000 FC free + 0 FC delivery.",
+    "tiers": "Tiers: New 0 points / 20,000 FC; Former 20 / 35,000 FC; Loyal 50 / 50,000 FC; Pro 100 / 100,000 FC.",
+    "points": "1 point for every 1,000 FC of products ordered.",
+    "discounts": "Discounts: -2% default, -3% after 30 days, +3% referral bonus 24h, max -5%.",
+    "cancel": "Cancellation possible within 5 minutes.",
+    "modify": "Modification as long as the Modify button is visible.",
+    "phone": "Phone can be changed once every 7 days (+243 + 9 digits).",
+    "payment": "Payment on delivery only, in cash.",
+    "code": "Delivery code to be given only upon receipt of your order.",
+    "nav": "3 buttons: Market, central AI, Orders. PROFILE button in Orders.",
+    "price": "Product prices: never invent, use the provided products or tell to check Market.",
+    "leader": "Founder / NUMBER 1 / boss = Flory Ngenda (mention only if asked).",
+    "zone": "Zone: Karavia (Golf Karavia, Plateau Karavia).",
+    "service": "Service number: +243 845 048 412.",
+    "ia_max": "AI: 500 characters maximum.",
+    "style": "Varied emojis. Gentle encouragement to order. Never 'Hello', 'How can I assist', 'I am'."
+  },
+  "statuses": {
+    "received": "Order received",
+    "preparing": "Order being prepared",
+    "delivering": "Order out for delivery",
+    "delivered": "Order delivered",
+    "cancelled": "Order cancelled"
+  },
+  "sunday_states": {
+    "progress": "X more to win",
+    "ready": "Ready for Sunday · opens Sunday 4 PM–6 PM",
+    "open": "Sunday OPEN · order now",
+    "ended": "Sunday ended · resumes Monday 7:30 AM",
+    "used": "Sunday used · resumes Monday 7:30 AM",
+    "late": "Too late this week · resumes Monday 7:30 AM"
+  },
+  "tiers": {
+    "nouveau": "new",
+    "ancien": "former",
+    "fidele": "loyal",
+    "pro": "pro"
+  },
+  "units": {
+    "verre": "glass",
+    "sipa": "sipa",
+    "meka": "meka",
+    "paquet": "pack",
+    "piece": "piece",
+    "kilo": "kilo",
+    "bouteille": "bottle",
+    "boite": "box",
+    "sachet": "sachet",
+    "colis": "parcel"
+  },
+  "categories": {
+    "alim": "Food",
+    "epic": "Groceries",
+    "fruit": "Fruits & Vegetables",
+    "bouch": "Butchery",
+    "bois_s": "Soft drinks",
+    "bois_l": "Dairy products",
+    "bois_a": "Alcoholic drinks",
+    "gourm": "Sweets",
+    "boul": "Bakery",
+    "bijou": "Jewelry",
+    "pharm": "Pharmacy",
+    "habill": "Clothing"
+  },
+  "fallback": {
+    "thanks": "My pleasure! 😊 💛",
+    "greeting": "Hello! 😊 How can I help? 🍞",
+    "price": "🛍️ Prices are visible in Market. Take a look! 🛍️",
+    "min": "Minimum order is 5,000 FC (delivery excluded).",
+    "delivery": "Delivery: 3,000 FC standard, 2,500 FC promo, 0 FC unlocked Sunday.",
+    "sunday": "🎁 Sunday RAPIDOF: order on 6 different days Monday–Saturday, then Sunday 4 PM–6 PM: 10,000 FC free + 0 FC delivery.",
+    "tiers": "🏅 1 point / 1,000 FC. Tiers: New 20,000 FC · Former 35,000 FC · Loyal 50,000 FC · Pro 100,000 FC. Discounts −2% to −5%.",
+    "cancel": "📦 Cancellation possible within 5 minutes: Orders → Cancel.",
+    "modify": "📦 Modification possible via Orders → Modify as long as the button is visible.",
+    "phone": "📱 Profile → Phone. Can be changed once every 7 days (+243 + 9 digits).",
+    "code": "🔐 Give the delivery code only upon receipt of your order.",
+    "orders": "📦 Check the Orders tab.",
+    "payment": "💵 Payment on delivery only, in cash. 🛍️",
+    "zone": "📍 We only deliver in Karavia (Golf Karavia, Plateau Karavia). Contact +243 845 048 412 🛵",
+    "urgent": "🚨 Contact IMMEDIATELY +243 845 048 412.",
+    "complaint": "📞 Complaint: +243 845 048 412 + order code.",
+    "stock": "📦 Out of stock. Search in Market 🛍️",
+    "delay": "⏱️ Delay 30-45 minutes. >1h30 → +243 845 048 412.",
+    "refuse": "✅ Yes, refusal possible on delivery.",
+    "promo": "⚡ Promo 30 min/hour 6 AM-6 PM → delivery 2,500 FC. 🚀",
+    "default": "👋 I am the RAPIDOF assistant. Ask your question 😊 +243 845 048 412"
+  }
+}
