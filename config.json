@@ -1,0 +1,27 @@
+{
+  "app": "RAPIDOFLY",
+  "city": "Lubumbashi",
+  "leader": "Flory Ngenda",
+  "whatsapp": "+243 845 048 412",
+  "min_order": 5000,
+  "delivery": { "standard": 3000, "promo": 2500 },
+  "promo_hours": { "start": 6, "end": 18, "minute_limit": 30 },
+  "sunday": { "day": 0, "start": 16, "end": 18, "goal": 6, "reward": 10000 },
+  "delivery_time": { "min": 30, "max": 45 },
+  "tiers": [
+    { "id": "nouveau", "min": 0,   "plafond": 20000 },
+    { "id": "ancien",  "min": 20,  "plafond": 35000 },
+    { "id": "fidele",  "min": 50,  "plafond": 50000 },
+    { "id": "pro",     "min": 100, "plafond": 100000 }
+  ],
+  "discounts": {
+    "default": 0.02,
+    "after_30_days": 0.03,
+    "referral_bonus": 0.03,
+    "max": 0.05
+  },
+  "points_per_fc": 1000,
+  "cancel_window_minutes": 5,
+  "phone_change_days": 7,
+  "ia_max_length": 500
+}
